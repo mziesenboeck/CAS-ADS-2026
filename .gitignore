@@ -1,0 +1,14 @@
+# data files stay local; only the empty folders are kept
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Jupyter autosave copies
+.ipynb_checkpoints/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+myenv/
