@@ -23,3 +23,11 @@ Folders as in [Cookiecutter Data Science](https://cookiecutter-data-science.driv
 ```
 
 Data files are not stored in the repository (see `.gitignore`).
+
+## Data sources
+
+- `data/raw/100233_snapshot_2026-10-03.csv`: local snapshot of 3 October 2026 of the dataset
+  "Kantonaler Stromverbrauch" ([data.bs.ch, dataset 100233](https://data.bs.ch/explore/dataset/100233/)),
+  Kanton Basel-Stadt, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  Used by `notebooks/assignment-module3.ipynb`. A snapshot, because the live dataset has had large gaps since 22 October 2026.
+- Weather (MeteoSwiss) and calendar (data.bs.ch, dataset 100074) are loaded online by the notebook.

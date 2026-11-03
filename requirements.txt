@@ -1,2 +1,8 @@
-# Packages for the notebooks in this repository
+# Packages for notebooks/assignment-module3.ipynb, tested with Python 3.12
 # install with: pip install -r requirements.txt
+numpy==2.4.2
+pandas==3.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+xgboost==3.4.1

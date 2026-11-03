@@ -2,6 +2,8 @@
 data/**
 !data/**/
 !data/**/.gitkeep
+# exception: the consumption snapshot used by notebooks/assignment-module3.ipynb (CC BY 4.0, see README)
+!data/raw/100233_snapshot_2026-10-03.csv
 
 # Jupyter autosave copies
 .ipynb_checkpoints/
