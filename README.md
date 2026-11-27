@@ -8,7 +8,7 @@ Author: Michael Ziesenböck
 ## Repository structure
 
 ```
-├── module-1/          <- Module 1
+├── module-1/          <- Module 1: Conceptual Design Report (PDF)
 ├── module-2/          <- Module 2
 ├── module-3/          <- Module 3: Machine Learning, project "Electricity consumption Basel-Stadt"
 ├── module-4/          <- Module 4
@@ -24,7 +24,7 @@ Author: Michael Ziesenböck
 
 | Folder | Content | Status |
 | :--- | :--- | :--- |
-| [module-1](module-1/) | – | no material yet |
+| [module-1](module-1/) | Conceptual Design Report: predicting the onset of diabetes (Pima Indians Diabetes dataset) | submitted December 2019 |
 | [module-2](module-2/) | – | no material yet |
 | [module-3](module-3/) | Day-ahead forecast of the hourly electricity consumption of Basel-Stadt (linear regression, XGBoost, PCA, k-means) | done, presented on 4 Nov 2026 |
 | [module-4](module-4/) | – | no material yet |
