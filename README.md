@@ -16,6 +16,7 @@ Author: Michael Ziesenböck
 ├── module-6/          <- Module 6
 ├── final-project/     <- Final project
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
@@ -54,7 +55,9 @@ A module folder with code lists its packages in its own `requirements.txt` and e
 
 ## Data and licences
 
-Data sources and their licences are listed in the README of each module.
+Code and texts in this repository are licensed under the [MIT License](LICENSE).
+
+Third-party data keeps its own licence. Data sources and their licences are listed in the README of each module.
 
 ## Questions
 
