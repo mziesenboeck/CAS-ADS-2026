@@ -32,9 +32,9 @@ Zeros for blood pressure or BMI are physically impossible. They were hidden miss
 
 [Module 2: notebook and poster](module-2/)
 
-## 2026: A question of my own
+## 2026: Data closer to my interests
 
-After a break of several years I came back to the CAS. In module 3 I chose my own data: the hourly electricity consumption of the canton of Basel-Stadt, together with weather and the calendar. The goal: forecast tomorrow, hour by hour.
+After a break of several years I came back to the CAS. In module 3 I chose data closer to my area of interest: the hourly electricity consumption of the canton of Basel-Stadt, together with weather and the calendar. The goal: forecast tomorrow, hour by hour.
 
 It took far longer than I expected, and almost every step taught me something:
 
