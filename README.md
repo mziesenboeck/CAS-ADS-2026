@@ -5,6 +5,8 @@ One folder per module and one folder for the final project. Each folder has its 
 
 Author: Michael Ziesenböck
 
+Website with the story behind the modules: <https://mziesenboeck.github.io/CAS-ADS-2026/>
+
 ## Repository structure
 
 ```

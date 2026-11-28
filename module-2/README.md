@@ -2,7 +2,7 @@
 
 **Exploratory data analysis and hypothesis tests: Pima Indians Diabetes dataset**
 
-- Notebook: [`notebooks/assignment-module2.ipynb`](notebooks/assignment-module2.ipynb), December 2019, the module 2 submission (Python 3.7, Jupyter, Anaconda)
+- Notebook: [`notebooks/assignment-module2.ipynb`](notebooks/assignment-module2.ipynb) ([view on nbviewer](https://nbviewer.org/github/mziesenboeck/CAS-ADS-2026/blob/main/module-2/notebooks/assignment-module2.ipynb)), December 2019, the module 2 submission (Python 3.7, Jupyter, Anaconda)
 - Poster: [`reports/cas-ads-m2-poster-2019.pdf`](reports/cas-ads-m2-poster-2019.pdf), September 2019, one page summarising the analysis; made together with Mustafa
 - Related: the [module 1 Conceptual Design Report](../module-1/) plans the same project and cites results from this notebook
 
