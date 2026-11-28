@@ -9,7 +9,7 @@ Author: Michael Ziesenböck
 
 ```
 ├── module-1/          <- Module 1: Conceptual Design Report (PDF)
-├── module-2/          <- Module 2
+├── module-2/          <- Module 2: exploratory data analysis (notebook, poster)
 ├── module-3/          <- Module 3: Machine Learning, project "Electricity consumption Basel-Stadt"
 ├── module-4/          <- Module 4
 ├── module-5/          <- Module 5
@@ -25,7 +25,7 @@ Author: Michael Ziesenböck
 | Folder | Content | Status |
 | :--- | :--- | :--- |
 | [module-1](module-1/) | Conceptual Design Report: predicting the onset of diabetes (Pima Indians Diabetes dataset) | submitted December 2019 |
-| [module-2](module-2/) | – | no material yet |
+| [module-2](module-2/) | Exploratory data analysis and hypothesis tests on the Pima Indians Diabetes dataset (notebook, poster) | submitted December 2019 |
 | [module-3](module-3/) | Day-ahead forecast of the hourly electricity consumption of Basel-Stadt (linear regression, XGBoost, PCA, k-means) | done, presented on 4 Nov 2026 |
 | [module-4](module-4/) | – | no material yet |
 | [module-5](module-5/) | – | no material yet |

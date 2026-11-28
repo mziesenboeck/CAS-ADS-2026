@@ -14,3 +14,6 @@ __pycache__/
 .venv/
 venv/
 myenv/
+
+# module 2: data file the reader downloads next to the notebook (licence unclear, see module-2/README.md)
+module-2/notebooks/*.csv
